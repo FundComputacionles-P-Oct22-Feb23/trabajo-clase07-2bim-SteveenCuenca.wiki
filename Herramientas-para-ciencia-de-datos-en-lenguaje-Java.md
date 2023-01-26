@@ -1,1 +1,2 @@
-![Java](https://user-images.githubusercontent.com/115649560/214769306-2f6e42b9-4568-443a-870e-65a2b300886d.png)
+
+![Cartel esquema idea principal y secundaria organizado amarillo](https://user-images.githubusercontent.com/115649560/214930280-5521104d-e037-44e4-b8e0-62f6fde66f16.png)
